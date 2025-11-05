@@ -1,0 +1,25 @@
+.modal {
+  position: absolute;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-content-placeholder);
+}
+
+.modalContainer {
+  position: relative;
+}
+
+.closeBtn {
+  position: absolute;
+  top: 0;
+  right: -64px;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 36px;
+  background-color: var(--color-light);
+}

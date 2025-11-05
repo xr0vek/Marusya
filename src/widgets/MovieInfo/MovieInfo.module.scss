@@ -1,0 +1,41 @@
+.movieInfo {
+  padding-top: 40px;
+  padding-bottom: 120px;
+
+  &__title {
+    padding: 0;
+    margin: 0;
+    margin-bottom: 64px;
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 48px;
+  }
+
+  &__list {
+    width: 50%;
+  }
+
+  &__item {
+    display: flex;
+    justify-content: space-between;
+    line-height: 24px;
+  }
+
+  span {
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 24px;
+    color: var(--font-color-secondary)
+  }
+
+  span:nth-child(2) {
+    padding: 4px;
+    flex-grow: 4;
+    border-bottom: 1px dashed var(--font-color-secondary);
+    transform: translateY(-4px);
+  }
+
+  span:nth-child(3) {
+    min-width: 40%;
+  }
+}

@@ -1,0 +1,38 @@
+.favorites {
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 40px;
+  }
+  
+  &__item {
+    position: relative;
+    border-radius: 16px;
+    cursor: pointer;
+
+    & img {
+      border-radius: 16px;
+    }
+  }
+
+  &__icon {
+    visibility: hidden;
+    opacity: 0;
+    position: absolute;
+    top: -19px;
+    right: -19px;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: var(--color-light);
+    transition: opacity .3s ease-in-out;
+  }
+
+  &__item:hover &__icon {
+    opacity: 1;
+    visibility: visible;
+  }
+}

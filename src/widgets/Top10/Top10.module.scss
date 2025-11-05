@@ -1,0 +1,40 @@
+.top10 {
+  padding-top: 40px;
+  padding-bottom: 120px;
+
+  &__title {
+    margin: 0;
+    padding: 0;
+    margin-bottom: 64px;
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 48px;
+  }
+
+  &__list {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 40px;
+  }
+
+  &__item {
+    position: relative;
+
+    img {
+      border-radius: 16px;
+    };
+
+    span {
+      position: absolute;
+      top: -12px;
+      left: -12px;
+      padding: 8px 24px;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 24px;
+      line-height: 32px;
+      color: var(--color-brand-active);
+      background-color: var(--color-light);
+    }
+  }
+}

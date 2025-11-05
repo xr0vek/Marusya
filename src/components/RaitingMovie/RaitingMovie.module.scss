@@ -1,0 +1,41 @@
+.container[data-kind='veryBad'] {
+  background-color: var(--color-raiting-very-bad);
+}
+.container[data-kind='bad'] {
+  background-color: var(--color-raiting-bad);
+
+}.container[data-kind='good'] {
+  background-color: var(--color-raiting-good);
+
+}.container[data-kind='excellent'] {
+  background-color: var(--color-raiting-excellent);
+}
+.container {
+  padding: 2px 8px;
+  display: flex;
+  gap: 4px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 16px;
+
+  span {
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 12px;
+    line-height: 16px;
+  }
+}
+
+.large {
+  padding: 4px 12px;
+
+  span {
+    font-size: 18px;
+    line-height: 24px;
+  }
+
+  svg {
+    width: 16px;
+    height: 16px;
+  }
+}

@@ -1,0 +1,25 @@
+.nav {
+  margin-right: 40px;
+
+  .list {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+  }
+
+  .item {
+    border-bottom: 1px solid var(--color-bg);
+  }
+
+  .item a {
+    padding: 8px 0;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  .underline {
+    border-bottom: 1px solid var(--color-bottom-side);
+  }
+}

@@ -1,0 +1,87 @@
+.authForm {
+  width: 420px;
+  padding: 64px 40px;
+  border-radius: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: var(--color-black);
+  background-color: var(--color-light);
+
+  img {
+    width: 132px;
+    padding-bottom: 40px;
+  }
+
+  h2 {
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  p {
+    padding: 0;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    text-align: center;
+  }
+
+  form {
+    width: 100%;
+    padding-bottom: 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+    label {
+      width: inherit;
+      position: relative;
+      margin-bottom: 12px;
+    }
+    
+    label:nth-last-child(2) {
+      margin-bottom: 24px;
+    }
+
+    input {
+      width: inherit;
+      padding: 16px;
+      padding-left: 52px;
+      outline: none;
+      border: none;
+      border-radius: 8px;
+      border: 1px solid var(--color-content-placeholder);
+      font-weight: 400;
+      font-style: Regular;
+      font-size: 18px;
+      line-height: 24px;
+      color: var(--color-content-placeholder);
+    }
+
+    svg {
+      position: absolute;
+      top: 16px;
+      left: 12px
+    }
+
+  }
+
+  span {
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 18px;
+    line-height: 24px;
+  }
+}
+
+.changeFormBtn {
+
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 18px;
+  line-height: 24px;
+}

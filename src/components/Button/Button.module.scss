@@ -1,0 +1,69 @@
+@use '@style/mixins' as m;
+
+.button {
+  width: fit-content;
+  padding: 16px 48px;
+  border-radius: 28px;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 24px;
+  color: var(--color-light);
+  transition: color .3s ease-in-out, background-color .3s ease-in-out;
+
+}
+
+.primary {
+  background-color: var(--color-primary-btn);
+}
+
+.primary:hover {
+  background-color: var(--color-light);
+  color: var(--color-black);
+}
+
+.primary:disabled {
+  background-color: var(--color-primary-disabled);
+  color: var(--color-font-disabled);
+}
+
+.secondary {
+  background-color: var(--color-secondary);
+}
+
+.secondary:hover {
+  background-color: var(--color-light);
+  color: var(--color-black);
+}
+
+.secondary:disabled {
+    background-color: var(--color-secondary-disabled);
+    color: var(--color-font-disabled);
+}
+
+.svg {
+  padding: 16px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-secondary);
+}
+
+.svg path {
+  transition: fill .3s ease-in-out;
+}
+
+.svg:hover {
+  background-color: var(--color-light);
+  color: var(--color-black);
+}
+
+.svg:hover svg path {
+  fill: var(--color-black)
+}
+
+.svg:disabled {
+  background-color: var(--color-secondary-disabled);
+  color: var(--color-font-disabled);
+}
+
+
